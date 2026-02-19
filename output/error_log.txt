@@ -1,0 +1,10 @@
+Productos excluidos:
+- PROD-051: costo inválido (costo_usd=nan)
+- PROD-017: stock inválido (Stock=0)
+- PROD-019: stock inválido (Stock=-1)
+- PROD-024: stock inválido (Stock=-1)
+- PROD-041: stock inválido (Stock=0)
+- PROD-055: stock inválido (Stock=-1)
+- PROD-070: stock inválido (Stock=-1)
+- PROD-006: SKU duplicado
+- PROD-016: SKU duplicado
